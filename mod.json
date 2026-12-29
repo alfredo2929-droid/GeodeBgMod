@@ -12,9 +12,7 @@
     "resources": {
         "files": [
             "resources/glass.vsh",
-            "resources/glass.fsh",
-            "resources/blur.vsh",
-            "resources/blur.fsh"
+            "resources/glass.fsh"
         ]
     }
 }
