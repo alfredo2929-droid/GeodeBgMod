@@ -13,3 +13,8 @@ jobs:
       - uses: geode-sdk/build-geode-mod@main
         with:
           target: Android64
+      - uses: actions/upload-artifact@v4
+        with:
+          name: liquid-glass-android64
+          path: build/*.geode
+          if-no-files-found: error
