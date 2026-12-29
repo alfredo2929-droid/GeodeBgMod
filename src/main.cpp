@@ -27,7 +27,7 @@ constexpr Param PARAMS[] = {
     {"pos-x", "Posizione X", -300.0, 300.0, 0.0},
     {"pos-y", "Posizione Y", -200.0, 200.0, 0.0},
     {"opacity", "Opacita sfondo", 0.0, 1.0, 1.0},
-    {"button-opacity", "Trasparenza Bottoni", 80.0, 220.0, 150.0},
+    {"button-opacity", "Trasparenza Bottoni", 0.0, 255.0, 150.0},
 };
 
 double value(std::size_t index) {
