@@ -1,0 +1,20 @@
+{
+    "geode": "6.2.0",
+    "gd": { "android": "2.2091" },
+    "id": "alfredo2929-droid.liquid-glass",
+    "name": "Liquid Glass Menu",
+    "version": "v1.0.0",
+    "developer": "alfredo2929-droid",
+    "description": "Sfondo personalizzato e pulsanti Liquid Glass nel menu principale.",
+    "dependencies": {
+        "geode.node-ids": ">=v1.0.0"
+    },
+    "resources": {
+        "files": [
+            "resources/glass.vsh",
+            "resources/glass.fsh",
+            "resources/blur.vsh",
+            "resources/blur.fsh"
+        ]
+    }
+}
