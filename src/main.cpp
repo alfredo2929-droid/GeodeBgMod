@@ -78,7 +78,7 @@ CCGLProgram* glassProgram() {
     return program;
 }
 
-CCSprite* spriteFromImage(std::vector<std::uint8_t> const& bytes) {
+CCSprite* spriteFromImage(std::vector<std::uint8_t>& bytes) {
     if (bytes.size() < 8) return nullptr;
 
     auto format = bytes[0] == 0xFF && bytes[1] == 0xD8
@@ -107,7 +107,8 @@ CCSprite* spriteFromImage(std::vector<std::uint8_t> const& bytes) {
 CCSprite* loadBackgroundSprite() {
     auto data = file::readBinary(imagePath());
     if (!data) return nullptr;
-    return spriteFromImage(data.unwrap());
+    auto bytes = data.unwrap();
+    return spriteFromImage(bytes);
 }
 
 void transformBackground(CCSprite* sprite) {
