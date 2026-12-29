@@ -285,7 +285,9 @@ protected:
             this->blurPass(m_a, m_b, radius, 0.f);
             this->blurPass(m_b, m_a, 0.f, radius);
         }
-        s_uvMax = {tex->getMaxS(), tex->getMaxT()};
+        auto pixelSize = tex->getContentSizeInPixels();
+        s_uvMax.x = pixelSize.width / tex->getPixelsWide();
+        s_uvMax.y = pixelSize.height / tex->getPixelsHigh();
         updateAllParams();
     }
 
